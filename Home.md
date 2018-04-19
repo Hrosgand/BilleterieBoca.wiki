@@ -20,12 +20,13 @@ L’accueil est séparé en deux onglets :
 Le premier permet, en fonction du match sélectionné et de la tribune choisie, de calculer le prix de la place et de situer sur le plan, à droite de l'écran, la position de la tribune.
 
 Exemple 1:
-
+![](https://42.meup.org/voZM0lk5/Capture%20d%C3%94%C3%87%C3%96e%E2%95%A0%C3%BCcran%202018-04-19%20a%E2%95%A0%C3%87%2016.32.46.png)
 
 Exemple 2:
 ![](https://42.meup.org/RUmsSpat/Capture%20d%C3%94%C3%87%C3%96e%E2%95%A0%C3%BCcran%202018-04-19%20a%E2%95%A0%C3%87%2016.32.19.png)
 
-Le second affiche les joueurs et leurs dispositions sur le terrain. De plus il y a la possibilité de les déplacer sur le terrain affiché.
+Le second onglet affiche les joueurs et leurs dispositions sur le terrain. De plus il y a la possibilité de les déplacer sur le terrain affiché.
+![](https://42.meup.org/RW7nuZOz/Capture%20d%C3%94%C3%87%C3%96e%E2%95%A0%C3%BCcran%202018-04-19%20a%E2%95%A0%C3%87%2016.35.23.png)
 
 ## Partie Technique
 
