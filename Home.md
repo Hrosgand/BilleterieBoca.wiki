@@ -35,7 +35,6 @@ Voici le schéma de la base de donnée utilisé:
 
 ![BDD](https://42.meup.org/87iYvOlm/bdd.PNG)
 
-### Objet:
 
 
 
