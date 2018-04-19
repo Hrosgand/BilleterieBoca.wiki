@@ -15,8 +15,15 @@ L’accueil est séparé en deux onglets :
 
 Le premier permet, en fonction du match sélectionné et de la tribune choisie, de calculer le prix de la place et de situer sur le plan, à droite de l'écran, la position de la tribune.
 
-Le second affiche les joueurs et leurs dispositions sur le terrain. De plus il y a la possibilité de les déplacer sur le terrain afficher.
+Le second affiche les joueurs et leurs dispositions sur le terrain. De plus il y a la possibilité de les déplacer sur le terrain affiché.
 
 ## Partie Technique
+
+### Base de Donnée
+Voici le schéma de la base de donnée utilisé:
+
+### Objet:
+
+
 
 
