@@ -1,0 +1,22 @@
+# Wiki 
+
+## Introduction 
+
+Cette application permet de calculer le prix des billets en fonction de la tribune et du match sélectionné. De plus, elle permet de voir l'équipe titulaire.
+
+## Partie Fonctionnel 
+
+### Ecran de Connexion :
+
+Si les identifiants sont incorrects, un message d’erreur s’affiche.
+
+### Accueil : 
+L’accueil est séparé en deux onglets :
+
+Le premier permet, en fonction du match sélectionné et de la tribune choisie, de calculer le prix de la place et de situer sur le plan, à droite de l'écran, la position de la tribune.
+
+Le second affiche les joueurs et leurs dispositions sur le terrain. De plus il y a la possibilité de les déplacer sur le terrain afficher.
+
+## Partie Technique
+
+
