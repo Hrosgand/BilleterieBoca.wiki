@@ -22,6 +22,8 @@ Le second affiche les joueurs et leurs dispositions sur le terrain. De plus il y
 ### Base de Donnée
 Voici le schéma de la base de donnée utilisé:
 
+![BDD](https://42.meup.org/87iYvOlm/bdd.PNG)
+
 ### Objet:
 
 
