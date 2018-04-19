@@ -37,6 +37,22 @@ Voici le schéma de la base de donnée utilisé:
 
 ### Les Méthodes Importantes 
 
+public Boolean getSociosByNumeroEtMdp(String numSocio, String mdp)
+        {
+            List<Socios> lS = getListSocios();
+            foreach (Socios s in lS)
+            {
+                if (numSocio == s.numSocio && mdp == s.mdp)
+                {
+                    return true;
+                }
+            }
+            return false;           
+        }
+
+Cette méthode permet de vérifier les identifiants et la possibilité de se connecter
+
+
 
 
 
