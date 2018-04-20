@@ -37,6 +37,19 @@ Voici le schéma de la base de donnée utilisé:
 
 ### Les Méthodes Importantes 
 
+private void btnConnection_Click(object sender, EventArgs e)
+        {
+            if (bSvc.getSociosByNumeroEtMdp(txbLogin.Text, txbMdp.Text))
+            {
+                Acceuil a = new Acceuil();
+                a.Show();
+            }
+            else
+            {
+                MessageBox.Show("Indentifiants incorrects");
+            }
+        }
+
 public Boolean getSociosByNumeroEtMdp(String numSocio, String mdp)
         {
             List<Socios> lS = getListSocios();
@@ -52,6 +65,18 @@ public Boolean getSociosByNumeroEtMdp(String numSocio, String mdp)
 
 Cette méthode permet de vérifier les identifiants et la possibilité de se connecter
 
+
+foreach (Match m in bS.getListMatchs())
+            {
+                cbxMatch.Items.Add(m.intitule);
+            }
+
+foreach (Tribunes t in bS.getListTribunes())
+            {
+                cbxTribunes.Items.Add(t.nom);
+            }
+
+Ces deux boucles servent à alimenter les deux combo-box (Match et Tribunes) pour l'écran Accueil.
 
 
 
